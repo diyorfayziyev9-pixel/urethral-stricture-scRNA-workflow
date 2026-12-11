@@ -1,0 +1,21 @@
+"flips","keloid","set","n","direction","p","agrees"
+"000","vs healthy","UP",6,"Up",0.00440018684334955,TRUE
+"000","vs healthy","DOWN",3,"Up",0.539660432519931,FALSE
+"000","vs non-lesional","UP",6,"Up",0.000131561415706798,TRUE
+"000","vs non-lesional","DOWN",3,"Up",0.0633856990711724,FALSE
+"000","rat day 3","UP+DOWN",7,"5/7 consistent in expected direction",NA,NA
+"001","vs healthy","UP",3,"Down",0.23781593125474,FALSE
+"001","vs healthy","DOWN",3,"Up",0.444378229419773,FALSE
+"001","vs non-lesional","DOWN",3,"Up",0.560315240996597,FALSE
+"001","vs non-lesional","UP",3,"Up",0.773189027139687,TRUE
+"001","rat day 3","UP+DOWN",7,"1/7 consistent in expected direction",NA,NA
+"010","vs healthy","DOWN",3,"Up",0.185236703608007,FALSE
+"010","vs healthy","UP",18,"Down",0.951488832452305,FALSE
+"010","vs non-lesional","DOWN",3,"Up",0.0542985619598837,FALSE
+"010","vs non-lesional","UP",18,"Up",0.561467887857896,TRUE
+"010","rat day 3","UP+DOWN",19,"4/19 consistent in expected direction",NA,NA
+"011","vs healthy","DOWN",18,"Up",2.29134587318546e-05,FALSE
+"011","vs healthy","UP",3,"Down",0.0962856177144112,FALSE
+"011","vs non-lesional","DOWN",18,"Up",3.72894827031098e-08,FALSE
+"011","vs non-lesional","UP",3,"Down",0.171715776949311,FALSE
+"011","rat day 3","UP+DOWN",19,"3/19 consistent in expected direction",NA,NA

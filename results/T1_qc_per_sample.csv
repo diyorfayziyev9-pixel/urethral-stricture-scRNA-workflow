@@ -1,0 +1,7 @@
+sample,group,cells_raw,cells_qc,median_genes,median_umi,cells_after_doublet_removal
+BH_1,Scar,17176,4965,1446,3230,4941
+BH_2,Scar,20492,12545,2138,5342,12315
+BH_3,Scar,13058,11067,2261,6586,10856
+ZC_1,Normal,18704,6992,1577,3531,6891
+ZC_2,Normal,20509,11663,2028,5124,11468
+ZC_3,Normal,13802,8042,2270,5561,7861

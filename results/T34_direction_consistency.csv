@@ -1,0 +1,4 @@
+method,n_DEG,frac_same_direction_all_3_patients
+Cell-level Wilcoxon,525,0.540952380952381
+Unpaired pseudobulk,2,1.0
+Paired pseudobulk,20,1.0

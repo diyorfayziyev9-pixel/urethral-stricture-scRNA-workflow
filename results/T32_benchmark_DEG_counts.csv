@@ -1,0 +1,22 @@
+comparison,method,n_DEG
+Scar vs normal (real contrast),Cell-level Wilcoxon,525
+Normal 1 vs Normal 2 (between-patient null),Cell-level Wilcoxon,1344
+Normal 1 vs Normal 3 (between-patient null),Cell-level Wilcoxon,3977
+Normal 2 vs Normal 3 (between-patient null),Cell-level Wilcoxon,2891
+Scar 1 vs Scar 2 (between-patient null),Cell-level Wilcoxon,2493
+Scar 1 vs Scar 3 (between-patient null),Cell-level Wilcoxon,3444
+Scar 2 vs Scar 3 (between-patient null),Cell-level Wilcoxon,2665
+BH_1 random halves (within-sample null),Cell-level Wilcoxon,0
+BH_2 random halves (within-sample null),Cell-level Wilcoxon,0
+BH_3 random halves (within-sample null),Cell-level Wilcoxon,0
+ZC_1 random halves (within-sample null),Cell-level Wilcoxon,0
+ZC_2 random halves (within-sample null),Cell-level Wilcoxon,0
+ZC_3 random halves (within-sample null),Cell-level Wilcoxon,0
+Scar vs normal (real contrast),Unpaired pseudobulk (~group),2
+Scar vs normal (real contrast),Paired pseudobulk (~patient + group),20
+Sign-flip 001 (paired null),Paired pseudobulk (~patient + group),16
+Sign-flip 010 (paired null),Paired pseudobulk (~patient + group),29
+Sign-flip 011 (paired null),Paired pseudobulk (~patient + group),23
+Sign-flip 100 (paired null),Paired pseudobulk (~patient + group),23
+Sign-flip 101 (paired null),Paired pseudobulk (~patient + group),29
+Sign-flip 110 (paired null),Paired pseudobulk (~patient + group),16

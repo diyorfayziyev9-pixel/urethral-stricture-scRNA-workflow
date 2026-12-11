@@ -1,0 +1,5 @@
+"comparison","set","NGenes","Direction","PValue","FDR"
+"keloid vs healthy","UP",6,"Up",0.00440018684334955,0.00880037368669911
+"keloid vs healthy","DOWN",3,"Up",0.539660432519931,0.539660432519931
+"keloid vs own non-lesional","UP",6,"Up",0.000131561415706798,0.000263122831413596
+"keloid vs own non-lesional","DOWN",3,"Up",0.0633856990711724,0.0633856990711724
