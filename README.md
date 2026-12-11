@@ -84,4 +84,4 @@ Key tables: `T16` paired differential expression (stress genes removed), `T18` s
 
 ## License and citation
 
-MIT License (see `LICENSE`). Please cite the article and the archived software (Zenodo DOI: to be added on release); see `CITATION.cff`.
+MIT License (see `LICENSE`). Please cite the article and the archived software (Zenodo DOI: https://doi.org/10.5281/zenodo.25090431); see `CITATION.cff`.
