@@ -1,0 +1,18 @@
+# Step 15. Signature-level test of the clean urethral fibroblast programme in keloid (camera + per-gene rank)
+suppressMessages(library(limma))
+up <- c("THBS1","LOX","SFRP2","APOE","C11orf96","PDGFRL"); dn <- c("C3","PTGDS","IGFBP2")
+k <- read.csv(gzfile("data/keloid/GSE158395_exp_fin_geo.csv.gz"), row.names=1, check.names=FALSE)
+st <- ifelse(grepl("_LS_", colnames(k)), "LS", ifelse(grepl("_NL_", colnames(k)), "NL", "Healthy"))
+pt <- ifelse(st=="Healthy", colnames(k), sub("_.*","",colnames(k))); k <- as.matrix(k[rowMeans(k) > 0, ])
+run <- function(X, d, coef, lab) {
+  fit <- eBayes(lmFit(X, d)); idx <- list(UP=which(rownames(X) %in% up), DOWN=which(rownames(X) %in% dn))
+  cam <- camera(X, idx, design=d, contrast=coef); tt <- topTable(fit, coef=coef, n=Inf)
+  pct <- sapply(up, function(g) if (g %in% rownames(tt)) round(100*mean(tt$t < tt[g,"t"]),1) else NA)
+  cat("==", lab, "\n"); print(cam); cat("UP genes, percentile of t among all genes:\n"); print(pct)
+  data.frame(comparison=lab, set=rownames(cam), cam, row.names=NULL)
+}
+s1 <- st!="NL"; g1 <- factor(st[s1], levels=c("Healthy","LS"))
+r1 <- run(k[,s1], model.matrix(~g1), "g1LS", "keloid vs healthy")
+s2 <- st!="Healthy"; g2 <- factor(st[s2], levels=c("NL","LS")); p2 <- factor(pt[s2])
+r2 <- run(k[,s2], model.matrix(~p2+g2), "g2LS", "keloid vs own non-lesional")
+write.csv(rbind(r1,r2), "results/T31_keloid_signature_camera.csv", row.names=FALSE)

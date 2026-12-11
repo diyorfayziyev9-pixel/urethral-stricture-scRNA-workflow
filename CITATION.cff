@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article and this software."
+title: "Robustness-first workflow for small paired single-cell datasets: urethral stricture analysis code"
+version: 1.0.0
+date-released: 2026-12-10
+license: MIT
+authors:
+  - family-names: Fayziyev
+    given-names: Diyor D.
+    affiliation: "Institute of Biophysics and Biochemistry, National University of Uzbekistan"
+  - family-names: Nizomov
+    given-names: Shukrillo A.
+    affiliation: "National Institute of Continuing Medical Education, Tashkent"
+  - family-names: Shukurov
+    given-names: Bakhrom S.
+    affiliation: "National Institute of Continuing Medical Education, Tashkent"
+  - family-names: Akilov
+    given-names: Khabibulla A.
+    affiliation: "National Institute of Continuing Medical Education, Tashkent"

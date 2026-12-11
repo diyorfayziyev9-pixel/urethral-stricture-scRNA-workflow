@@ -1,0 +1,14 @@
+{
+  "title": "Robustness-first workflow for small paired single-cell datasets: urethral stricture analysis code (v1.0.0)",
+  "upload_type": "software",
+  "description": "Analysis code for the article 'A Robustness-First Workflow for Small Paired Single-Cell Datasets Reveals a Hypoxia-Associated LOX–SFRP2 Fibroblast Programme in Human Urethral Stricture'. Paired pseudobulk differential expression, leave-one-patient-out checks, composition-versus-expression test, pathway/TF footprints, ligand–receptor analysis, cross-species and cross-tissue validation, and stress tests (patient-held-out machine learning, eQTL Mendelian randomisation).",
+  "creators": [
+    {"name": "Fayziyev, Diyor D.", "affiliation": "Institute of Biophysics and Biochemistry, National University of Uzbekistan"},
+    {"name": "Nizomov, Shukrillo A.", "affiliation": "National Institute of Continuing Medical Education, Tashkent"},
+    {"name": "Shukurov, Bakhrom S.", "affiliation": "National Institute of Continuing Medical Education, Tashkent"},
+    {"name": "Akilov, Khabibulla A.", "affiliation": "National Institute of Continuing Medical Education, Tashkent"}
+  ],
+  "license": "MIT",
+  "keywords": ["single-cell RNA-seq", "pseudobulk", "reproducibility", "urethral stricture", "fibrosis", "LOX", "SFRP2"],
+  "access_right": "open"
+}
