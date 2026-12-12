@@ -2,7 +2,7 @@
 
 Analysis code for the article:
 
-> Fayziyev D.D., Nizomov Sh.A., Shukurov B.S., Akilov Kh.A. **A Robustness-First Workflow for Small Paired Single-Cell Datasets Reveals a Hypoxia-Associated LOX–SFRP2 Fibroblast Programme in Human Urethral Stricture.** *BioMedInformatics* (submitted, 2026).
+> Nizomov Sh., Shukurov B., Akilov Kh., Fayziev D. **A Robustness-First Workflow for Small Paired Single-Cell Datasets Reveals a Hypoxia-Associated LOX–SFRP2 Fibroblast Programme in Human Urethral Stricture.** *BioMedInformatics* (submitted, 2026).
 
 Clinical single-cell studies often include only a few patients. This workflow is built for that case: it tests effects within patients, reports every effect patient by patient, and treats machine learning and genetic analyses as stress tests whose failures are reported.
 
