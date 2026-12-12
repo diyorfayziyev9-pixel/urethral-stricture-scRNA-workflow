@@ -5,15 +5,16 @@ version: 1.0.0
 date-released: 2026-12-10
 license: MIT
 authors:
-  - family-names: Fayziyev
-    given-names: Diyor D.
-    affiliation: "Institute of Biophysics and Biochemistry, National University of Uzbekistan"
   - family-names: Nizomov
-    given-names: Shukrillo A.
+    given-names: Shukrillo
     affiliation: "National Institute of Continuing Medical Education, Tashkent"
   - family-names: Shukurov
-    given-names: Bakhrom S.
+    given-names: Bakhrom
     affiliation: "National Institute of Continuing Medical Education, Tashkent"
   - family-names: Akilov
-    given-names: Khabibulla A.
+    given-names: Khabibulla
     affiliation: "National Institute of Continuing Medical Education, Tashkent"
+  - family-names: Fayziev
+    given-names: Diyor
+    affiliation: "Institute of Biophysics and Biochemistry, National University of Uzbekistan"
+doi: 10.5281/zenodo.25090431
